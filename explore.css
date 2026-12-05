@@ -14,9 +14,6 @@ body:has(.explore-page) :is(.header-inner, main, footer) {
   margin-bottom: 20px;
   border-bottom: 1px solid var(--rule);
 }
-.explore-heading h1 {
-  font-size: clamp(44px, 4.6vw, 64px);
-}
 .explore-search {
   display: flex;
   align-items: center;
@@ -78,7 +75,6 @@ body:has(.explore-page) :is(.header-inner, main, footer) {
   align-items: center;
   color: inherit;
   font: 680 16px/1.3 var(--sans);
-  letter-spacing: -0.24px;
 }
 .filter-heading :focus-visible {
   outline-color: var(--gold);
@@ -324,7 +320,6 @@ body:has(.explore-page) :is(.header-inner, main, footer) {
 }
 .result-total h2 {
   font: 630 18px/1.35 var(--sans);
-  letter-spacing: -0.5px;
   font-variant-numeric: tabular-nums;
   scroll-margin-top: 16px;
 }
@@ -511,9 +506,6 @@ body:has(.explore-page) :is(.header-inner, main, footer) {
     gap: 13px;
     padding-bottom: 15px;
     margin-bottom: 12px;
-  }
-  .explore-heading h1 {
-    font-size: 45px;
   }
   .explore-search {
     width: 100%;

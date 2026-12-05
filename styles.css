@@ -4,12 +4,6 @@
   font-weight: 100 1000;
   font-display: swap;
 }
-@font-face {
-  font-family: Instrument Serif;
-  src: url(assets/fonts/instrument-serif.ttf) format("truetype");
-  font-weight: 400;
-  font-display: swap;
-}
 :root {
   color-scheme: light;
   --surface: #ffffff;
@@ -29,8 +23,7 @@
   --danger: #ac1a1a;
   --danger-soft: #f7e8e8;
   --danger-border: #d9a5a5;
-  --serif: "Instrument Serif", Georgia, serif;
-  --sans: "DM Sans", Arial, sans-serif;
+  --sans: "DM Sans", system-ui, sans-serif;
 }
 * {
   box-sizing: border-box;
@@ -44,7 +37,7 @@ body {
   margin: 0;
   background: var(--surface);
   color: var(--ink);
-  font: 15px/1.5 var(--sans);
+  font: 1rem/1.55 var(--sans);
   min-height: 100vh;
 }
 button,
@@ -120,8 +113,8 @@ body > footer {
   text-decoration: none;
   color: var(--navy);
   font-size: 21px;
-  letter-spacing: -0.9px;
-  font-weight: 740;
+  letter-spacing: -0.015em;
+  font-weight: 700;
   white-space: nowrap;
 }
 .brand b {
@@ -162,19 +155,22 @@ p {
 h1,
 h2 {
   color: var(--navy);
-  font: 400 52px/1.02 var(--serif);
-  letter-spacing: -1.6px;
+  font-weight: 600;
+  line-height: 1.18;
+}
+h1 {
+  font-size: clamp(2rem, 1.5rem + 1.7vw, 2.875rem);
 }
 h2 {
   color: var(--primary);
-  font-size: 39px;
-  letter-spacing: -0.8px;
+  font-size: clamp(1.5rem, 1.25rem + 0.8vw, 2rem);
+  line-height: 1.25;
 }
 h3 {
   color: var(--navy);
   font-size: 18px;
-  line-height: 1.3;
-  letter-spacing: -0.4px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 h4 {
   color: var(--navy);
@@ -188,10 +184,9 @@ h4 {
   padding: 10px 0 32px;
 }
 .hero h1 {
-  max-width: 15ch;
-  font-size: clamp(2.75rem, 5vw, 4.5rem);
-  line-height: 1;
-  letter-spacing: -0.035em;
+  max-width: 16ch;
+  font-size: clamp(2.25rem, 1.65rem + 2.3vw, 3.5rem);
+  line-height: 1.14;
   text-wrap: balance;
 }
 .intro {
@@ -256,8 +251,8 @@ h4 {
 }
 .atlas-title h2 {
   color: inherit;
-  font: 520 15px/1.1 var(--sans);
-  letter-spacing: 0;
+  font-size: 1rem;
+  line-height: 1.35;
 }
 .atlas-title span {
   width: 7px;
@@ -299,13 +294,13 @@ h4 {
 .atlas-grid strong {
   color: var(--primary);
   font-size: 0.875rem;
-  line-height: 1.2;
-  font-weight: 640;
+  line-height: 1.35;
+  font-weight: 600;
   overflow-wrap: anywhere;
 }
 .atlas-grid small {
   font-size: 0.75rem;
-  line-height: 1.3;
+  line-height: 1.4;
   color: var(--muted);
 }
 .stats {
@@ -328,11 +323,10 @@ h4 {
 }
 .stat b {
   color: var(--primary);
-  font-family: var(--serif);
-  font-size: clamp(2.25rem, 3.2vw, 2.75rem);
-  font-weight: 400;
-  line-height: 1;
-  letter-spacing: -1.4px;
+  font-size: clamp(1.875rem, 1.5rem + 0.9vw, 2.25rem);
+  font-weight: 550;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1.15;
 }
 .stat span {
   color: var(--muted);
@@ -689,9 +683,6 @@ h4 {
 .page-intro {
   margin: 0 0 24px;
 }
-.page-intro h1 {
-  font-size: clamp(48px, 5.3vw, 72px);
-}
 .page-intro .intro {
   margin-top: 9px;
   max-width: 77ch;
@@ -1002,7 +993,7 @@ body:has(dialog[open]) {
   font-size: 14px;
 }
 dialog h2 {
-  font-size: clamp(31px, 4vw, 46px);
+  font-size: clamp(1.5rem, 1.25rem + 1.2vw, 2.25rem);
   overflow-wrap: anywhere;
 }
 dialog h3 {
@@ -1201,9 +1192,6 @@ footer a {
   .stat + .stat {
     padding-left: 12px;
   }
-  h2 {
-    font-size: 32px;
-  }
   .cards {
     grid-template-columns: 1fr;
   }
@@ -1213,9 +1201,6 @@ footer a {
   }
   .section-head {
     align-items: center;
-  }
-  .page-intro h1 {
-    font-size: 48px;
   }
   .page-intro .intro {
     font-size: 15px;
